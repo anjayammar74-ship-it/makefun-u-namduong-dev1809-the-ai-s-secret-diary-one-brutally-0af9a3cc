@@ -1,4 +1,5 @@
 // The AI's Secret Diary: One Brutally Honest Line — make.fun entry (program/v1, no network, deterministic).
+// Prep note: header revised in the submit-prep session; entry line unchanged.
 // Rebuild, written fresh in a post-opening session (bounty opened 8 Des 2026 07:05 WIB).
 // Writes a single line to /output/entry.txt (falls back to ./output/entry.txt
 // only if /output is not writable, e.g. local testing outside the sandbox).
